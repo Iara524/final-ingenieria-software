@@ -7,6 +7,9 @@
 ## Descripción del Proyecto
 Este proyecto es parte del curso final de Ingeniería de Software. Se aplican conceptos de metodologías ágiles, control de versiones con Git, y buenas prácticas en desarrollo de software. 
 
-
+## Tecnologias usadas 
+HTML
+CSS
+Javascript
 
 
